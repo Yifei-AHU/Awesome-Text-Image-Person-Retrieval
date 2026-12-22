@@ -38,6 +38,14 @@ Markdown format:
 ## 📄 Papers
 
 ### 2026
+- `[Liu et al. IJCV27]` Memory-Guided Completion Network for Incomplete-Modality Text-Based Person Re-Identification, IJCV 2027. [[PDF](https://link.springer.com/article/10.1007/s11263-026-03141-2)]
+
+- `[Yang et al. TIP27]` ID-Guided Adversarial Attack Against Text-to-Image Person ReID, TIP 2027. [[PDF](https://ieeexplore.ieee.org/document/11844183)] [[Code](https://github.com/XI-Lab-XDU/IDGA)]
+
+- `[Shi et al. TCSVT26]` Structure-Aware Dual-Space Alignment for Text-Based Person Search, TCSVT 2026. [[PDF](https://ieeexplore.ieee.org/document/11860055)]
+
+- `[Wang et al. NeurIPS26]` Reranking with Intra-modal Visual Association for Text-to-Image Person Re-Identification, NeurIPS 2026. [[Paper](https://neurips.cc/virtual/2026/poster/153512)] [[Code](https://github.com/Epiphany1536/RIVA)]
+
 - `[Yang et al. MM26]` Beyond Contrastive: Generative Reranking for Multilingual Text-Based Person Retrieval, ACM MM 2026. [[PDF](https://doi.org/10.1145/3767308.3835886)]
 
 - `[Zhou et al. MM26]` Vision-Grounded Semantic Learning and Alignment for Scalable Multilingual Text-Based Person Retrieval, ACM MM 2026. [[PDF](https://doi.org/10.1145/3767308.3836472)]
