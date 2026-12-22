@@ -38,6 +38,14 @@ Markdown format:
 ## 📄 Papers
 
 ### 2026
+- `[Liu et al. IJCV27]` Memory-Guided Completion Network for Incomplete-Modality Text-Based Person Re-Identification, IJCV 2027. [[PDF](https://link.springer.com/article/10.1007/s11263-026-03141-2)]
+
+- `[Yang et al. TIP27]` ID-Guided Adversarial Attack Against Text-to-Image Person ReID, TIP 2027. [[PDF](https://ieeexplore.ieee.org/document/11844183)]
+
+- `[Shi et al. TCSVT26]` Structure-Aware Dual-Space Alignment for Text-Based Person Search, TCSVT 2026. [[PDF](https://ieeexplore.ieee.org/document/11860055)]
+
+- `[Wang et al. NeurIPS26]` Reranking with Intra-modal Visual Association for Text-to-Image Person Re-Identification, NeurIPS 2026. [[PDF](https://neurips.cc/virtual/2026/poster/153512)]
+
 - `[Yang et al. MM26]` Beyond Contrastive: Generative Reranking for Multilingual Text-Based Person Retrieval, ACM MM 2026. [[PDF](https://doi.org/10.1145/3767308.3835886)]
 
 - `[Zhou et al. MM26]` Vision-Grounded Semantic Learning and Alignment for Scalable Multilingual Text-Based Person Retrieval, ACM MM 2026. [[PDF](https://doi.org/10.1145/3767308.3836472)]
@@ -191,6 +199,8 @@ Text-Image Person Re-Identification, CVPR 2026. [[PDF](https://openaccess.thecvf
 |[TAG-PEDES](https://github.com/Flame-Chasers/TAG-PR)|2025|28,206|6,840|
 
 ## 📄 Papers
+* `[Zhou et al. NeurIPS26]` View-Spectral Reconciliation Learning for Text-based Multispectral Aerial–Ground Person Re-Identification, NeurIPS 2026. [[PDF](https://neurips.cc/virtual/2026/poster/153176)]
+
 * `[Deng et al. CVPR26]` Cross-modal Fuzzy Alignment Network for Text-Aerial Person Retrieval and A Large-scale Benchmark, CVPR 2026. [[PDF](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Cross-modal_Fuzzy_Alignment_Network_for_Text-Aerial_Person_Retrieval_and_A_CVPR_2026_paper.html)] [[Code](https://github.com/Yifei-AHU/AERI-PEDES)]
 
 * `[Wang et al. TCSVT25]` AEA-FIRM: Adaptive Elastic Alignment With Fine-Grained Representation Mining for Text-Based Aerial Pedestrian Retrieval, TCSVT 2025. [[PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11072214)] [[Code](https://github.com/xbdxwyh/AEA-FIRM-main)]
@@ -249,6 +259,8 @@ Text-Image Person Re-Identification, CVPR 2026. [[PDF](https://openaccess.thecvf
 |[Interactive-PEDES](https://github.com/XLearning-SCU/LLaVA-ReID)|2025|54,749|13,051|
 
 ## 📄 Papers
+* `[Bai et al. NeurIPS26]` Listening to the Retriever: Perturbation-Sensitive Question Selection for Interactive Person Retrieval, NeurIPS 2026. [[Paper](https://neurips.cc/virtual/2026/poster/148774)]
+             
 * `[Bai et al. CVPR25]` Chat-based Person Retrieval via Dialogue-Refined Cross-Modal Alignment, CVPR 2025. [[PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Bai_Chat-based_Person_Retrieval_via_Dialogue-Refined_Cross-Modal_Alignment_CVPR_2025_paper.pdf)] [[Code](https://github.com/Flame-Chasers/DiaNA)]
 
 * `[Xie et al. EMNLP25]` Chat-Driven Text Generation and Interaction for Person Retrieval, EMNLP 2025. [[PDF](https://aclanthology.org/2025.emnlp-main.266.pdf)]
@@ -268,6 +280,8 @@ Text-Image Person Re-Identification, CVPR 2026. [[PDF](https://openaccess.thecvf
 |TV-MARS|2026|16,360|16,360|
 
 ## 📄 Papers
+* `[Sun et al. TMM26]` Struct-TVReID: LLM-Driven Structural Grounding for Text-to-Video Person Re-identification, TMM 2026. [[PDF](https://ieeexplore.ieee.org/document/11846136)]
+
 * `[Zhang et al. MM24]` TVPR: Text-to-Video Person Retrieval and a New Benchmark, ACM MM 2024. [[PDF](https://dl.acm.org/doi/pdf/10.1145/3664647.3681715)] 
 
 * `[Meng et al. Information Sciences26]` Spatio-temporal semantic alignment leveraging human structural priors for text-to-video person retrieval, Information Sciences 2026. [[PDF](https://www.sciencedirect.com/science/article/pii/S0020025526003452)]
