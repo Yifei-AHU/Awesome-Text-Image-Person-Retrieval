@@ -44,7 +44,7 @@ Markdown format:
 
 - `[Shi et al. TCSVT26]` Structure-Aware Dual-Space Alignment for Text-Based Person Search, TCSVT 2026. [[PDF](https://ieeexplore.ieee.org/document/11860055)]
 
-- `[Wang et al. NeurIPS26]` Reranking with Intra-modal Visual Association for Text-to-Image Person Re-Identification, NeurIPS 2026. [[Paper](https://neurips.cc/virtual/2026/poster/153512)] [[Code](https://github.com/Epiphany1536/RIVA)]
+- `[Wang et al. NeurIPS26]` Reranking with Intra-modal Visual Association for Text-to-Image Person Re-Identification, NeurIPS 2026. [[PDF](https://neurips.cc/virtual/2026/poster/153512)]
 
 - `[Yang et al. MM26]` Beyond Contrastive: Generative Reranking for Multilingual Text-Based Person Retrieval, ACM MM 2026. [[PDF](https://doi.org/10.1145/3767308.3835886)]
 
